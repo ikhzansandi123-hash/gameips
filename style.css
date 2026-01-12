@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('bckiground.jpeg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 25px;
+    margin: 60px auto;
+    width: 60%;
+    border-radius: 15px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+#timer, #scoreNow {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffd966;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 8px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffd966;
+}
+
+#score {
+    font-size: 22px;
+    margin-top: 20px;
+}
